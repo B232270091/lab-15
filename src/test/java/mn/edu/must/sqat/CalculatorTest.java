@@ -82,4 +82,16 @@ class CalculatorTest {
         assertEquals(Integer.MIN_VALUE, calc.multiply(Integer.MIN_VALUE, 1));
         assertEquals(Integer.MAX_VALUE, calc.multiply(Integer.MAX_VALUE, 1));
     }
+
+    @Test
+    @DisplayName("percentOf: бутархай хувийг буцаана")
+    void percentOfReturnsFractionalPercentage() {
+        assertEquals(12.5, calc.percentOf(1, 8), 1e-9);
+    }
+
+    @Test
+    @DisplayName("percentOf: тэг хуваарьт 0.0 буцаана")
+    void percentOfWithZeroDenominatorReturnsZero() {
+        assertEquals(0.0, calc.percentOf(7, 0), 1e-9);
+    }
 }

@@ -5,3 +5,49 @@ PR #1 initial build | success | 6f21f186b815acf3ad243ed08de542e44bb6e4c6 https:/
 [INFO] All coverage checks have been met.
 [INFO] BUILD SUCCESS
 
+PR #1 after review | success | 05c2661f0803bb65323f34570bee81b2b92b5052
+https://github.com/B232270091/lab-15/actions/runs/49875448332
+[INFO] You have 0 Checkstyle violations.
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.111 s -- in mn.edu.must.sqat.CalculatorTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0
+[INFO] All coverage checks have been met.
+[INFO] BUILD SUCCESS
+
+Main after PR #1 squash merge | success | 7629a6ecade9b503d2e2e643bbaa74235c703104
+https://github.com/B232270091/lab-15/actions/runs/49879266140
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.094 s -- in mn.edu.must.sqat.CalculatorTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0
+[INFO] All coverage checks have been met.
+[INFO] BUILD SUCCESS
+
+PR #2 Checkstyle failure | failure | 2245554ed895e0f93f3475415042c73aa36653d5
+https://github.com/B232270091/lab-15/actions/runs/49880111020
+[ERROR] /home/runner/work/lab-15/lab-15/src/main/java/mn/edu/must/sqat/Calculator.java:38:19: Name 'Percent_Of' must match pattern '^[a-z][a-zA-Z0-9]*$'. [MethodName]
+[ERROR] /home/runner/work/lab-15/lab-15/src/main/java/mn/edu/must/sqat/Calculator.java:39:9: 'if' construct must use '{}'s. [NeedBraces]
+[ERROR] /home/runner/work/lab-15/lab-15/src/main/java/mn/edu/must/sqat/Calculator.java:40:17: '*' is not followed by whitespace. [WhitespaceAround]
+[ERROR] /home/runner/work/lab-15/lab-15/src/main/java/mn/edu/must/sqat/Calculator.java:40:17: '*' is not preceded with whitespace. [WhitespaceAround]
+[ERROR] /home/runner/work/lab-15/lab-15/src/main/java/mn/edu/must/sqat/Calculator.java:40:23: '/' is not followed by whitespace. [WhitespaceAround]
+[ERROR] /home/runner/work/lab-15/lab-15/src/main/java/mn/edu/must/sqat/Calculator.java:40:23: '/' is not preceded with whitespace. [WhitespaceAround]
+[INFO] BUILD FAILURE
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-checkstyle-plugin:3.3.1:check (checkstyle-check) on project lab15-review-ci: You have 6 Checkstyle violations. -> [Help 1]
+
+PR #2 merge state after Checkstyle failure: BLOCKED
+
+PR #2 JaCoCo failure | failure | 764c1a37b1c940db8864f80cd866c514b8084560
+https://github.com/B232270091/lab-15/actions/runs/49880509995
+[INFO] You have 0 Checkstyle violations.
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.084 s -- in mn.edu.must.sqat.CalculatorTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0
+[WARNING] Rule violated for bundle lab15-review-ci: lines covered ratio is 0.70, but expected minimum is 0.80
+[INFO] BUILD FAILURE
+
+PR #2 merge state after JaCoCo failure: BLOCKED
+
+PR #2 green | success | 9d036a9a9177aa76a7bfafd092e8c9250dc784df
+https://github.com/B232270091/lab-15/actions/runs/49880841196
+[INFO] You have 0 Checkstyle violations.
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.113 s -- in mn.edu.must.sqat.CalculatorTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0
+[INFO] All coverage checks have been met.
+[INFO] BUILD SUCCESS
+

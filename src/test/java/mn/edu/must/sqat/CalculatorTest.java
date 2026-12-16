@@ -69,4 +69,17 @@ class CalculatorTest {
     void divideByZeroThrows() {
         assertThrows(IllegalArgumentException.class, () -> calc.divide(10, 0));
     }
+
+    @Test
+    @DisplayName("divide: сөрөг хуваарьтай үр дүн тэг рүү тасарна")
+    void divideNegativeDivisorTruncates() {
+        assertEquals(-3, calc.divide(7, -2));
+    }
+
+    @Test
+    @DisplayName("multiply: int-ийн хоёр хязгаарыг нэгээр үржүүлэх")
+    void multiplyIntBoundsByOne() {
+        assertEquals(Integer.MIN_VALUE, calc.multiply(Integer.MIN_VALUE, 1));
+        assertEquals(Integer.MAX_VALUE, calc.multiply(Integer.MAX_VALUE, 1));
+    }
 }

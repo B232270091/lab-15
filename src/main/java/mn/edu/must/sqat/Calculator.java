@@ -23,7 +23,11 @@ public final class Calculator {
         return a * b;
     }
 
-    /** Бүхэл тоогоор хуваана. */
+    /**
+     * Бүхэл тоогоор хувааж, бутархай хэсгийг тэг рүү тасална.
+     *
+     * @throws IllegalArgumentException хуваарь тэг үед
+     */
     public int divide(int a, int b) {
         if (b == 0) {
             throw new IllegalArgumentException("0-д хуваах боломжгүй");
